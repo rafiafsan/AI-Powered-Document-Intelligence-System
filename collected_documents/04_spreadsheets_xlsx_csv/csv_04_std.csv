@@ -1,0 +1,2 @@
+Invoice_No,Date,Vendor,Customer,Description,Qty,Unit Price,Line Total,Subtotal,Tax,Total,Currency
+INV-CSV-004,2026-11-05,Redwood Security Systems,FinCorp International,Cloud Storage & Backup,1,400.0,400.0,400.0,60.0,460.0,USD

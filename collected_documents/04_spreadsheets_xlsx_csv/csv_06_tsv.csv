@@ -1,0 +1,2 @@
+Invoice_No	Date	Vendor	Customer	Description	Qty	Unit Price	Line Total	Subtotal	Tax	Total	Currency
+INV-CSV-006	2026-11-07	EuroParts Manufacturing	Global Retail Corp	API Gateway Enterprise Tier	1	490.0	490.0	490.0	73.5	563.5	GBP

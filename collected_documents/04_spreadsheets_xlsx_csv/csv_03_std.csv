@@ -1,0 +1,2 @@
+﻿Invoice_No,Date,Vendor,Customer,Description,Qty,Unit Price,Line Total,Subtotal,Tax,Total,Currency
+INV-CSV-003,2026-11-04,BlueSky Hosting LLC,Meridian Holdings,Industrial Packaging Cartons,1,355.0,355.0,355.0,53.25,408.25,AUD

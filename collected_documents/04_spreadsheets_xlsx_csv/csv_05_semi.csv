@@ -1,0 +1,2 @@
+Invoice_No;Date;Vendor;Customer;Description;Qty;Unit Price;Line Total;Subtotal;Tax;Total;Currency
+INV-CSV-005;2026-11-06;Pacific Courier Express;Acorn Enterprises;Telemetry Hardware Sensors;1;445.0;445.0;445.0;66.75;511.75;EUR

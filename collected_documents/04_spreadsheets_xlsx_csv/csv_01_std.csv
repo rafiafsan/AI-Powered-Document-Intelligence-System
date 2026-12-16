@@ -1,0 +1,2 @@
+Invoice_No,Date,Vendor,Customer,Description,Qty,Unit Price,Line Total,Subtotal,Tax,Total,Currency
+INV-CSV-001,2026-11-02,Summit Packaging Co,Acorn Enterprises,International Freight Pallet,1,265.0,265.0,265.0,39.75,304.75,GBP
