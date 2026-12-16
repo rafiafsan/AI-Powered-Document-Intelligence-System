@@ -1,4 +1,4 @@
-# DocuPulse AI — Financial Document Intelligence System
+# AI-Powered-Document-Intelligence-System
 
 An end-to-end AI-powered document processing, OCR, structured information extraction, validation, cross-verification (`PDF ↔ PDF` and `PDF ↔ Excel/CSV`), semantic search, and human-in-the-loop review platform designed to handle high-volume financial documents including **~1,000-page PDFs**.
 
